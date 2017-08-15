@@ -1,0 +1,14 @@
+### Welcome! ###
+
+* * * * * * * * Work in Progress* * * * * * * * * * 
+----
+* * Tentative Agenda * * 
+
+# # Proxies
+# # (urllib2)
+# # VPN
+
+
+
+----
+
